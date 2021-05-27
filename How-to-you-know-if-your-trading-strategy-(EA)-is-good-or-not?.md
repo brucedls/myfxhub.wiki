@@ -2,11 +2,19 @@ We can use strategy tester to check if your trading strategy is good or not?
 
 1. Before you do anything in Strategy Tester, make sure that the EA you want to test is installed. You can do this by going to: File > Open Data Folder.
 
+![data-folder](https://github.com/brucedls/myfxhub/blob/master/usage/images/data-folder.png)
+
 2. From there, open this folder: MQL4 > Experts. Then drag your EA file into that folder.
+
+![ea-folder](https://github.com/brucedls/myfxhub/blob/master/usage/images/EA-folder.png)
 
 3. Now that your EA is installed, open MT4 and click on the Strategy Tester button.
 
+![strategy-tester-button](https://github.com/brucedls/myfxhub/blob/master/usage/images/strategy-tester.jpg)
+
 4. The Strategy Tester window will appear at the bottom of your screen. You are now ready to do your first test of your EA.
+
+![strategy-tester](https://github.com/brucedls/myfxhub/blob/master/usage/images/strategy-tester.png)
 
 5. Here is an explanation of the settings: 
 
@@ -38,12 +46,20 @@ This is the fastest way to backtest because it doesn’t have to constantly upda
 
 6. You can also look on the Report tab to see the stats on your test.
 
+![report](https://github.com/brucedls/myfxhub/blob/master/usage/images/report.png)
+
 The Results tab will show you all the trades that were taken.
 
-Once the test is completed, you can click on the Open chart button and you will see of the trades that were taken.
+![results](https://github.com/brucedls/myfxhub/blob/master/usage/images/results.png)
+
+Once the test is completed, you can click on the Open chart button and you will see all the trades that were taken.
+
+![trades](https://github.com/brucedls/myfxhub/blob/master/usage/images/chart-trades.png)
 
 7. How to Use Visual Mode in Strategy Tester
 
 Visual mode will open a chart and show you the execution of every single trade.
 
 In order to use visual mode, simply check the Visual mode box before you click the Start button on your test.
+
+![visual mode](https://github.com/brucedls/myfxhub/blob/master/usage/images/visual-mode.jpg)
