@@ -21,15 +21,25 @@ We can use strategy tester to check if your trading strategy is good or not?
 In the first box, select your EA from the dropdown list.
 
   **Symbol**: Select the symbol that you want to backtest on.
+
   **Model**: Use the default Every tick setting.
+
   **Use Date**: Leave this box checked and select the From and To dates that you want to use for this test.
+
   **Visual mode**: Leave this box unchecked for now. You can also ignore all of the settings immediately to the right of this box. They will be grayed out anyway.
+
   **Period**: Select the timeframe chart that you want to test from the dropdown list.
+
   **Spread**: Leave as Current.
+
   **Expert properties button**: Click on this button to change the settings of the EA.
+
   **Symbol properties button**: You won’t have to use this button in this tutorial.
+
   **Open chart**: Only click this button after a test has been completed.
+
   **Modify expert**: This is only used to modify the source code of the indicator. You won’t need this for your first test.
+
   **Optimization**: Uncheck this box. We will get into optimization later in this post.
 
 Once everything is setup, then click on the Start button.
